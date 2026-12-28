@@ -1,0 +1,2 @@
+// Your own signing settings go in Local.xcconfig, which Git ignores. See "On an iPhone" in the README.
+#include? "Local.xcconfig"
